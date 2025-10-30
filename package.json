@@ -1,0 +1,13 @@
+{
+  "name": "small-frontend-sorting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Package sorting function with tests",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/sort.test.js",
+    "start": "node tests/sort.test.js"
+  }
+}
+
+
